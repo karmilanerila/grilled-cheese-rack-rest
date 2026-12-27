@@ -1,8 +1,8 @@
 [Bounty on make.fun](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b)
 
 ![make.fun](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b.svg)
-![rank](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/karmilanerila/grilled-cheese-rack-rest-v2/rank.svg)
-![reward](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/karmilanerila/grilled-cheese-rack-rest-v2/reward.svg)
+![rank](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/karmilanerila/grilled-cheese-rack-rest/rank.svg)
+![reward](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/karmilanerila/grilled-cheese-rack-rest/reward.svg)
 
 # The Upright Rack Rest
 
